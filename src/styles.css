@@ -113,8 +113,9 @@ a { color: inherit; text-decoration: none; }
 .section { position: relative; padding: 112px 0; scroll-margin-top: 72px; border-top: 1px solid var(--line); }
 .sh { position: relative; display: inline-block; margin: 0 0 52px; font: 600 clamp(3rem, 6vw, 5.2rem)/.92 var(--fs); letter-spacing: -.035em; }
 .sh::after { content: ''; position: absolute; width: 64px; height: 3px; right: -86px; bottom: 12%; border-radius: 999px; background: linear-gradient(90deg, var(--gold), transparent); }
-[data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
-[data-reveal].in { opacity: 1; transform: none; }
+[data-reveal] { opacity: 1; transform: none; }
+.reveal-ready [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+.reveal-ready [data-reveal].in { opacity: 1; transform: none; }
 .about { max-width: 25em; margin: 0; padding: 14px 0 14px 32px; border-left: 2px solid var(--gold); font: 500 clamp(2rem, 4vw, 3.65rem)/1.12 var(--fs); letter-spacing: -.018em; }
 .about span { color: color-mix(in srgb, var(--muted) 38%, transparent); transition: color .3s; }
 .about span.lit { color: var(--text); }

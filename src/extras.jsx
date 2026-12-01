@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches
+const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const clamp = (v) => Math.min(1, Math.max(0, v))
 
 export function Cursor() {
@@ -68,9 +68,9 @@ export function Portrait({ me }) {
 
 export function ScrollWords({ text }) {
   const ref = useRef(null)
-  const [p, setP] = useState(reduced() ? 1 : 0)
+  const [p, setP] = useState(0)
   useEffect(() => {
-    if (reduced()) return
+    if (reduced()) { setP(1); return }
     let raf = 0
     const f = () => {
       if (raf) return

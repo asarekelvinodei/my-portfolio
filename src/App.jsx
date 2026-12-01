@@ -12,6 +12,7 @@ const WORDS = ['Administer', 'Analyse', 'Build']
 
 function useReveal() {
   useEffect(() => {
+    document.documentElement.classList.add('reveal-ready')
     const io = new IntersectionObserver((es) => es.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) }
     }), { threshold: 0.15 })
@@ -21,7 +22,8 @@ function useReveal() {
 }
 
 export default function App() {
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'dark')
+  const [theme, setTheme] = useState('dark')
+  const themeReady = useRef(false)
   const [active, setActive] = useState('')
   const [menu, setMenu] = useState(false)
   const progressRef = useRef(null)
@@ -40,6 +42,15 @@ export default function App() {
   }, [])
 
   useEffect(() => {
+    const savedTheme = document.documentElement.dataset.theme
+    if (savedTheme === 'light' || savedTheme === 'dark') setTheme(savedTheme)
+  }, [])
+
+  useEffect(() => {
+    if (!themeReady.current) {
+      themeReady.current = true
+      return
+    }
     document.documentElement.dataset.theme = theme
     try { localStorage.setItem('theme-v3', theme) } catch (e) { /* ignore */ }
   }, [theme])

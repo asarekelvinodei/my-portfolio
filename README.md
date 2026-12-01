@@ -18,7 +18,7 @@ Open the address it prints (usually http://localhost:5173).
 ```
 npm run build
 ```
-This creates a `dist` folder, which Vercel, Netlify or GitHub Pages can publish.
+This creates a `dist` folder, which Vercel, Netlify or GitHub Pages can publish. The production build pre-renders the portfolio HTML so crawlers and link previews can read its content without running JavaScript.
 
 ## Profile photo
 Save your picture as `public/photo.jpg` (portrait, about 800 x 1000 px). Until then, your initials show instead.
