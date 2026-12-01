@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import Lenis from 'lenis'
-import { me, projects, jobs, education, tools, groups } from './data'
+import { me, projects, jobs, education, toolGroups, groups } from './data'
 import Network from './Network'
 import { Cursor, Portrait, ScrollWords, Work, Contact, Constellation } from './extras'
 
@@ -234,8 +234,15 @@ export default function App() {
         </section>
 
         <Contact me={me} />
-        <div className="marquee" aria-label="Tools and technologies">
-          <ul>{[...tools, ...tools].map((t, i) => <li key={i}>{t}</li>)}</ul>
+        <div className="marquee" aria-label="Tools and technologies by category">
+          <ul>
+            {[...toolGroups, ...toolGroups].map((group, i) => (
+              <li className="marquee-group" key={`${group.title}-${i}`} aria-hidden={i >= toolGroups.length}>
+                <span className="marquee-label">{group.title}</span>
+                <span className="marquee-items">{group.items.join(' / ')}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </main>
 

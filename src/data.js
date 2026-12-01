@@ -17,7 +17,7 @@ export const me = {
 export const skills = [
   { name: 'Windows domain', note: 'Joining machines, fixing trust relationship errors, user access support.' },
   { name: 'Troubleshooting', note: 'Structured diagnosis of hardware and software faults to cut downtime.' },
-  { name: 'Networking', note: 'Cable termination, network troubleshooting and introductory Wireshark.' },
+  { name: 'Networking', note: 'Cable termination and network troubleshooting.' },
   { name: 'Linux and macOS', note: 'Ubuntu, macOS, Git and VirtualBox for testing and development.' },
   { name: 'SQL and MySQL', note: 'Database design and queries, with XAMPP and PHP for local work.' },
   { name: 'Data analysis', note: 'Excel and Tableau for cleaning, analysing and visualising data.' },
@@ -65,7 +65,7 @@ export const jobs = [
   },
   {
     org: 'University of Ghana Medical School, Korle Bu', role: 'IT Attachment', period: '2023',
-    text: 'Helped the IT unit resolve staff technical issues, gained hands-on experience with structured cabling and Wireshark, and prepared desktops for deployment.',
+    text: 'Helped the IT unit resolve staff technical issues, gained hands-on experience with structured cabling and network troubleshooting, and prepared desktops for deployment.',
   },
 ]
 
@@ -74,7 +74,11 @@ export const education = [
   { school: 'Ofori Panin Senior High School', course: 'WASSCE, Business with Elective ICT', detail: 'Tafo Kukurantumi.' },
 ]
 
-export const tools = ['Windows', 'Ubuntu/Linux', 'macOS', 'SQL', 'MySQL', 'XAMPP', 'Excel', 'Google Sheets', 'Tableau', 'HTML', 'CSS', 'JavaScript', 'React', 'Vite', 'Tailwind CSS', 'PHP', 'Git', 'Wireshark', 'VirtualBox', 'Microsoft Office']
+export const toolGroups = [
+  { title: 'Data & Analytics', items: ['Excel', 'SQL', 'Tableau', 'Google Sheets'] },
+  { title: 'Databases & Web', items: ['MySQL', 'XAMPP', 'HTML', 'CSS', 'JavaScript', 'React', 'Vite', 'Tailwind CSS', 'PHP'] },
+  { title: 'Systems & Tools', items: ['Windows', 'Ubuntu/Linux', 'macOS', 'Git', 'VirtualBox', 'Microsoft Office'] },
+]
 
 export const groups = [
   { title: 'IT administration', items: ['Windows domain', 'Trust relationship fixes', 'User access support', 'Desktop deployment', 'Hardware repair', 'Issue tracking'] },
