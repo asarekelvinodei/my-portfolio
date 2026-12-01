@@ -44,7 +44,7 @@ export const projects = [
     title: 'Mobile subscriptions vs internet use',
     text: 'Sourced and cleaned telecom data for five African countries from 2000 to 2024, then built an interactive Tableau dashboard comparing mobile subscription growth with internet penetration.',
     category: 'Data analytics',
-    tags: ['Excel', 'Tableau', 'Data storytelling'], href: 'https://public.tableau.com/app/profile/kelvin.asare.odei',
+    tags: ['Excel', 'Tableau', 'Data storytelling'], href: 'https://public.tableau.com/app/profile/kelvin.asare.odei/viz/MobileSubscriptionsvsInternetUseinFiveAfricanCountries/MobileSubscriptionsvsInternetUseinFiveAfricanCountries2000-2024',
     points: ['Cleaned and analysed 24 years of data (2000 to 2024) in Excel.', 'Published an interactive dashboard on Tableau Public.', 'Compared trends across countries and time using data storytelling principles.'],
   },
   {
